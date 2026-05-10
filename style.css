@@ -1,0 +1,188 @@
+*{
+    margin:0;
+    padding:0;
+}
+a{
+    text-decoration:none;
+    color: #454545;
+    font-size: 25px ;
+    margin: 5px;
+    padding: 10px 15px 10px 15px;
+    border-radius: 15px;
+}
+body{
+    font-family: sans-serif;
+    color:#454545;
+    background-color: #FBF5F3;
+    font-size: 20px;
+    text-align: justify;
+}
+header{
+    background-color: #D1E000;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.header{
+    font-size: 50px;
+    font-weight: 200;
+}
+nav{
+    background-color: #E5EA5D;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+img{
+    padding: 12px;
+    border-radius: 20px;
+}
+footer{
+    background-color: #6b6b6b;
+    padding-left: auto;
+    padding-right: auto;
+    color:black;
+    height: 40px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 284px ;
+}
+.boximg{
+    float: left;
+}
+.floatright{
+    float: right;
+}
+.textbox{
+    background-color: #77BB00;
+    width: 60%;
+    margin-left: 20%;
+    min-height: 194px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+h2{
+    text-align: center;
+    padding: 10px;
+}
+p{
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    line-height: 25px;
+}
+a:hover{
+    background-color:#77BB00;
+}
+
+.galeriaimg{
+    width: 300px;
+}
+.galeriadiv{
+    background-color: #77BB00;
+    margin: 20px;
+    width: 350px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.galeriabox{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1560px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+@media (max-width:900px){
+    .boximg{
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .textbox{
+        width: 80%;
+        margin-left: 10%;
+        margin-top: 26px;
+    }
+    footer{
+        margin-top: 30px;
+    }
+    a{
+        padding: 5px 10px 5px 10px;
+    }
+    .galeriaimg{
+        width: 150px;
+    }
+    .galeriadiv{
+        width: 175px;
+        height: 225px;
+    }
+}
+.konkursbox{
+    background-color:#77BB00;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 30px;
+    padding-bottom: 30px;
+}
+.zasady{
+    display: flex;
+    align-items: center;
+}
+.kategorie{
+    display: flex;
+}
+.konkursh1{
+    text-align: center;
+    padding:20px;
+}
+.kattext{
+    margin-left: 15%;
+}
+.textw{
+    font-size: 24px;
+}
+table{
+    margin-left: 10px;
+    border:1px solid black;
+    border-collapse: collapse;
+}
+td{
+    text-align: center;
+}
+.timg{
+    width:200px;
+}
+.formularz{
+    background-color: #77BB00;
+    text-align: center;
+    border-radius: 20px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 413px;
+}
+.formh{
+    font-size:30px;
+    padding: 20px;
+}
+label{
+    margin:40px;
+}
+button{
+    margin:12px;
+    width: 80px;
+    height:30px;
+    text-align: center;
+    background-color: #6caa00;
+    border-radius:10px;
+}
+button:hover{
+    background-color:#619900;
+}
